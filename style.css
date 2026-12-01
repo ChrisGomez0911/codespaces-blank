@@ -24,7 +24,10 @@ header h1 {
 }
 
 nav {
-  margin-top: 20px;
+  margin-top: 0;
+  padding: 10px;
+  text-align: center;
+  background-color: #247ba0;
 }
 
 nav a {
