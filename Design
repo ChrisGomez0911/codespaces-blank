@@ -1,0 +1,110 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: Arial, sans-serif;
+background-color: #f4fff7;
+color: #333;
+line-height: 1.6;
+}
+
+/* Header */
+header {
+background-color: #247ba0;
+color: white;
+text-align: center;
+padding: 30px 15px;
+}
+
+header h1 {
+font-size: 38px;
+margin-bottom: 5px;
+}
+
+nav {
+margin-top: 20px;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 12px;
+font-weight: bold;
+}
+
+nav a:hover {
+color: #ffb347;
+}
+
+/* Welcome Section */
+.welcome {
+background-color: #d8f3dc;
+padding: 80px 20px;
+text-align: center;
+}
+
+.welcome h2 {
+color: #16865b;
+font-size: 36px;
+}
+
+.welcome p {
+max-width: 650px;
+margin: 15px auto;
+}
+
+/* Buttons */
+.button {
+display: inline-block;
+background-color: #ff9f1c;
+color: white;
+padding: 12px 25px;
+border-radius: 25px;
+text-decoration: none;
+margin-top: 15px;
+}
+
+.button:hover {
+background-color: #e88700;
+}
+
+/* Sections */
+section {
+padding: 50px 20px;
+text-align: center;
+}
+
+section h2 {
+color: #247ba0;
+font-size: 28px;
+margin-bottom: 15px;
+}
+
+/* Resource Cards */
+.card {
+display: inline-block;
+background-color: white;
+padding: 25px;
+margin: 15px;
+width: 280px;
+min-height: 170px;
+border-radius: 15px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+vertical-align: top;
+}
+
+.card h3 {
+color: #16865b;
+margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+background-color: #247ba0;
+color: white;
+text-align: center;
+padding: 25px;
+}
