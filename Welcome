@@ -1,0 +1,10 @@
+<h2>Welcome to Our Community</h2>
+
+<div class="search-box">
+<input type="text" id="searchInput"
+placeholder="Search community resources...">
+
+<button onclick="searchResources()">Search</button>
+</div>
+
+<p id="searchMessage"></p>
