@@ -171,3 +171,38 @@ section {
     padding: 35px 15px;
 }
 }
+
+/* Contact Form */
+
+form {
+background: white;
+padding: 25px;
+border-radius: 12px;
+box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+form label {
+display: block;
+margin-top: 15px;
+font-weight: bold;
+}
+
+form input,
+form select,
+form textarea {
+width: 100%;
+padding: 12px;
+margin-top: 7px;
+border: 1px solid #ccc;
+border-radius: 7px;
+font-family: Arial, sans-serif;
+}
+
+form button {
+margin-top: 20px;
+}
+
+#formMessage {
+font-weight: bold;
+color: #247ba0;
+}
