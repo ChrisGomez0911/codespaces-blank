@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Assistance</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Food Assistance</h1>
+<p>Find food and meal support in your community.</p>
+<nav><a href="index.html">Home</a></nav>
+</header>
+
+<section>
+<h2>Food Resources</h2>
+
+<div class="card">
+<h3>Local Food Banks</h3>
+<p>Find organizations that provide groceries and food support.</p>
+</div>
+
+<div class="card">
+<h3>Community Meals</h3>
+<p>Explore programs that offer meals to community members.</p>
+</div>
+</section>
+
+<footer>
+<p>Community Connect</p>
+</footer>
+
+</body>
+</html>

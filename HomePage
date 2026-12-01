@@ -1,0 +1,27 @@
+<section id="resources">
+<h2>Community Resources</h2>
+
+<div class="card">
+<h3>Food Assistance</h3>
+<p>Find food banks and meal assistance programs.</p>
+<a href="food.html" class="button">Learn More</a>
+</div>
+
+<div class="card">
+<h3>Family Services</h3>
+<p>Find support and programs for families.</p>
+<a href="family.html" class="button">Learn More</a>
+</div>
+
+<div class="card">
+<h3>Tutoring Programs</h3>
+<p>Find educational support and tutoring.</p>
+<a href="tutoring.html" class="button">Learn More</a>
+</div>
+
+<div class="card">
+<h3>Learning Resources</h3>
+<p>Explore helpful educational resources.</p>
+<a href="learning.html" class="button">Learn More</a>
+</div>
+</section>
