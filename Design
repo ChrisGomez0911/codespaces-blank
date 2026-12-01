@@ -109,35 +109,6 @@ text-align: center;
 padding: 25px;
 }
 
-.search-box {
-margin: 25px auto;
-display: flex;
-justify-content: center;
-gap: 10px;
-flex-wrap: wrap;
-}
-
-.search-box input {
-padding: 13px;
-width: 280px;
-border: 2px solid #247ba0;
-border-radius: 25px;
-font-size: 15px;
-}
-
-.search-box button {
-background-color: #ff9f1c;
-color: white;
-border: none;
-padding: 13px 22px;
-border-radius: 25px;
-cursor: pointer;
-}
-
-.search-box button:hover {
-background-color: #e88700;
-}
-
 /* Mobile-Friendly Design */
 @media screen and (max-width: 600px) {
 
@@ -161,10 +132,6 @@ nav a {
 .card {
     width: 90%;
     margin: 12px auto;
-}
-
-.search-box input {
-    width: 90%;
 }
 
 section {

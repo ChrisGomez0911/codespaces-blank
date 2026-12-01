@@ -52,40 +52,6 @@ nav a:hover {
   font-size: 36px;
 }
 
-.search-box {
-  margin: 25px auto 0;
-  display: flex;
-  justify-content: center;
-  gap: 10px;
-  flex-wrap: wrap;
-}
-
-.search-box input {
-  padding: 13px;
-  width: 280px;
-  border: 2px solid #247ba0;
-  border-radius: 25px;
-  font-size: 15px;
-}
-
-.search-box button,
-.button {
-  display: inline-block;
-  background-color: #ff9f1c;
-  color: white;
-  border: none;
-  border-radius: 25px;
-  padding: 12px 25px;
-  text-decoration: none;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-.search-box button:hover,
-.button:hover {
-  background-color: #e88700;
-}
-
 section {
   padding: 50px 20px;
   text-align: center;
@@ -132,6 +98,6 @@ footer {
   .welcome { padding: 45px 15px; }
   .welcome h2 { font-size: 27px; }
   .card { width: 90%; margin: 12px auto; }
-  .search-box input { width: 90%; }
   section { padding: 35px 15px; }
 }
+

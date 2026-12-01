@@ -22,12 +22,6 @@
 
   <section class="welcome">
     <h2>Welcome to Our Community</h2>
-    <p>Explore programs and support available to you in Brookside.</p>
-    <div class="search-box">
-      <input type="text" id="searchInput" placeholder="Search community resources...">
-      <button type="button" onclick="searchResources()">Search</button>
-    </div>
-    <p id="searchMessage"></p>
   </section>
 
   <main>
@@ -59,6 +53,29 @@
     <p>Community Connect | Brookside</p>
   </footer>
   <script src="script.js"></script>
+
+<script>
+let fontSize = 16;
+
+function changeFont(amount) {
+fontSize += amount;
+
+if (fontSize < 12) fontSize = 12;
+if (fontSize > 28) fontSize = 28;
+
+document.body.style.fontSize = fontSize + "px";
+}
+
+function toggleContrast() {
+document.body.classList.toggle("high-contrast");
+}
+
+function resetPage() {
+fontSize = 16;
+document.body.style.fontSize = "16px";
+document.body.classList.remove("high-contrast");
+}
+</script>
 </body>
 </html>
 
@@ -90,5 +107,59 @@ font-size: 16px;
 
 nav a:hover {
 color: #ffc9a8;
+}
+
+/* Accessibility Options */
+.accessibility {
+text-align: center;
+padding: 15px;
+background-color: #e8f0f5;
+}
+
+.accessibility button {
+padding: 10px 15px;
+margin: 5px;
+border: 2px solid #123d5a;
+border-radius: 6px;
+background-color: #123d5a;
+color: white;
+cursor: pointer;
+font-size: 16px;
+}
+
+/* Easy-to-see keyboard focus */
+button:focus-visible,
+a:focus-visible {
+outline: 4px solid orange;
+outline-offset: 4px;
+}
+
+/* High Contrast */
+.high-contrast {
+background-color: black !important;
+color: white !important;
+}
+
+.high-contrast nav,
+.high-contrast header,
+.high-contrast footer {
+background-color: black !important;
+color: white !important;
+}
+
+.high-contrast a,
+.high-contrast p,
+.high-contrast h1,
+.high-contrast h2 {
+color: white !important;
+}
+
+/* Easier reading */
+body {
+line-height: 1.6;
+}
+
+button, a {
+cursor: pointer;
 }
 </style>
