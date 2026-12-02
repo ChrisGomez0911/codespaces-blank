@@ -41,13 +41,13 @@ color: #126438;
 
 /* Welcome Section */
 .welcome {
-background-color: #17BF88;
+background-color: #96F3D4;
 padding: 80px 20px;
 text-align: center;
 }
 
 .welcome h2 {
-color: #96F3D4;
+color: #ffffff;
 font-size: 36px;
 }
 
