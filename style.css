@@ -6,13 +6,13 @@
 
 body {
   font-family: Arial, sans-serif;
-  background-color: #f4fff7;
+  background-color: #C2F4E2;
   color: #333;
   line-height: 1.6;
 }
 
 header {
-  background-color: #247ba0;
+  background-color: #E9FBF5;
   color: white;
   text-align: center;
   padding: 30px 15px;
@@ -27,7 +27,7 @@ nav {
   margin-top: 0;
   padding: 10px;
   text-align: center;
-  background-color: #247ba0;
+  background-color: #9BEDCF;
 }
 
 nav a {
