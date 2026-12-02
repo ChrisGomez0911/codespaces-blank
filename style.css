@@ -101,3 +101,15 @@ footer {
   section { padding: 35px 15px; }
 }
 
+.accessibility-link {
+background-color: #ffc9a8;
+color: #123d5a !important;
+padding: 10px 16px;
+border-radius: 8px;
+text-decoration: none;
+font-weight: bold;
+}
+
+.accessibility-link:hover {
+background-color: white;
+}
