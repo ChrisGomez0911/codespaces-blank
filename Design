@@ -78,7 +78,7 @@ text-align: center;
 }
 
 section h2 {
-color: #247ba0;
+color: #0049D1;
 font-size: 28px;
 margin-bottom: 15px;
 }
@@ -97,13 +97,13 @@ vertical-align: top;
 }
 
 .card h3 {
-color: #16865b;
+color: #2E77FF;
 margin-bottom: 10px;
 }
 
 /* Footer */
 footer {
-background-color: #247ba0;
+background-color: #5C95FF;
 color: white;
 text-align: center;
 padding: 25px;
