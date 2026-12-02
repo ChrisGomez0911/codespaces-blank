@@ -6,13 +6,13 @@
 
 body {
   font-family: Arial, sans-serif;
-  background-color: #C2F4E2;
+  background-color: #74E7AA;
   color: #333;
   line-height: 1.6;
 }
 
 header {
-  background-color: #E9FBF5;
+  background-color: #4DE092;
   color: white;
   text-align: center;
   padding: 30px 15px;
@@ -27,7 +27,7 @@ nav {
   margin-top: 0;
   padding: 10px;
   text-align: center;
-  background-color: #9BEDCF;
+  background-color: #188B4E;
 }
 
 nav a {
@@ -38,7 +38,7 @@ nav a {
 }
 
 nav a:hover {
-  color: #ffb347;
+  color: #126438;
 }
 
 .welcome {
